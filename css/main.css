@@ -413,6 +413,10 @@ nav {
   opacity: 1;
   transform: translateY(0);
 }
+  .timeline-img {
+  margin: auto;
+  width: 200px;
+  }
 
 }
 @media only screen and (min-width: 25em) {
